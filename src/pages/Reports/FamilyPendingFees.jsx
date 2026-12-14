@@ -372,7 +372,7 @@ export default function FamilyPendingFeesReport() {
                         <div className="flex gap-4">
                             <img src={logo} alt="Logo" className="h-16 w-auto grayscale" />
                             <div>
-                                <h1 className="text-xl font-bold uppercase">Buraq School System</h1>
+                                <h1 className="text-xl font-bold uppercase">Buraq School & College</h1>
                                 <p className="text-xs font-semibold uppercase">{selectedBranchName}</p>
                                 <p className="text-[8pt] text-gray-600 mt-0.5 font-bold uppercase tracking-widest">Family Pending Dues Statement • {dayjs().format('MMMM DD, YYYY')}</p>
                             </div>

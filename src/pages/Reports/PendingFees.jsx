@@ -394,7 +394,7 @@ export default function PendingFeesReport() {
                         <div className="flex gap-5">
                             <img src={logo} alt="School Logo" className="h-20 w-auto object-contain" style={{ filter: 'grayscale(100%)' }} />
                             <div>
-                                <h1 className="text-2xl font-bold tracking-tight text-gray-900 uppercase">Buraq School System</h1>
+                                <h1 className="text-2xl font-bold tracking-tight text-gray-900 uppercase">Buraq School & College</h1>
                                 <p className="text-[10pt] font-semibold text-gray-700 uppercase tracking-widest">{selectedBranchName}</p>
                                 <p className="text-[8pt] text-gray-500 mt-1 uppercase font-medium">Pending Dues Statement • {dayjs().format('MMMM DD, YYYY')}</p>
                             </div>

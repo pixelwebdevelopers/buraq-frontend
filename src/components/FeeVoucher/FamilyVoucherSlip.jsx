@@ -1,4 +1,5 @@
 import React from 'react';
+import { sortAccountsEasyPaisaFirst } from './voucherUtils';
 
 const monthNames = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 
@@ -10,6 +11,7 @@ export default function FamilyVoucherSlip({ group, family, students, accounts = 
     const totalPaid = parseFloat(group.totalPaid || 0);
     const previousBalance = parseFloat(group.previousBalance || 0);
     const currentTotal = totalAmount + previousBalance;
+    const sortedAccounts = sortAccountsEasyPaisaFirst(accounts);
 
     // Create a map of student ID to voucher for easy lookup
     const studentVoucherMap = {};
@@ -50,8 +52,8 @@ export default function FamilyVoucherSlip({ group, family, students, accounts = 
                 {/* Account Info Box */}
                 <div className="border border-black rounded-lg p-2 mb-2">
                     <div className="space-y-1 text-xs">
-                        {accounts.length > 0 ? (
-                            accounts.map((acc, idx) => {
+                        {sortedAccounts.length > 0 ? (
+                            sortedAccounts.map((acc, idx) => {
                                 const label = acc.name?.toLowerCase().endsWith('account') ? acc.name : `${acc.name} Account`;
                                 return (
                                     <div key={idx} className="leading-tight">
@@ -69,7 +71,7 @@ export default function FamilyVoucherSlip({ group, family, students, accounts = 
                         )}
 
                         <div className="pt-1 border-t border-gray-300 font-black uppercase text-[11px]">
-                            ({String.fromCharCode(65 + accounts.length)}) Cash in office
+                            ({String.fromCharCode(65 + sortedAccounts.length)}) Cash in office
                         </div>
                     </div>
                 </div>

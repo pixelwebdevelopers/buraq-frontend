@@ -24,7 +24,7 @@ export default function VoucherManager({ filters }) {
         if (!filters.branchId || !filters.currentClass) return;
         setLoading(true);
         try {
-            const result = await feeService.getBulkFees({ ...filters, page, limit: 10 });
+            const result = await feeService.getBulkFees({ ...filters, page, limit: 12 });
             setVouchers(result.data);
             setPagination(result.pagination);
         } catch (error) {

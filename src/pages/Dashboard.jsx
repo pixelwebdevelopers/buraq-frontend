@@ -5,7 +5,7 @@ import analyticsService from '@/services/analyticsService';
 import branchService from '@/services/branchService';
 import {
     FaUserGraduate, FaBuilding, FaUserTie, FaMoneyBillWave,
-    FaChartLine, FaArrowUp, FaArrowDown, FaCalendarAlt, FaBalanceScale
+    FaChartLine, FaArrowUp, FaArrowDown, FaCalendarAlt, FaBalanceScale, FaUsers
 } from 'react-icons/fa';
 import StatsCard from '@/components/dashboard/StatsCard';
 import LineBarChart from '@/components/dashboard/charts/LineBarChart';
@@ -26,7 +26,7 @@ export default function Dashboard() {
     const isAdmin = role === 'ADMIN';
     const canSeeFinance = role === 'ADMIN' || role === 'PRINCIPAL';
 
-    const [stats, setStats] = useState({ totalStudents: 0, totalStaff: 0, totalBranches: 0, totalPrincipals: 0 });
+    const [stats, setStats] = useState({ totalStudents: 0, totalStaff: 0, totalBranches: 0, totalPrincipals: 0, totalFamilies: 0 });
     const [loading, setLoading] = useState(true);
 
     const [analytics, setAnalytics] = useState(null);
@@ -42,7 +42,8 @@ export default function Dashboard() {
                 totalStudents: data.totalStudents || 0,
                 totalStaff: data.totalStaff || 0,
                 totalBranches: data.totalBranches || 0,
-                totalPrincipals: data.totalPrincipals || 0
+                totalPrincipals: data.totalPrincipals || 0,
+                totalFamilies: data.totalFamilies || 0
             }))
             .catch(err => console.error(err))
             .finally(() => setLoading(false));
@@ -125,7 +126,7 @@ export default function Dashboard() {
             </div>
 
             {/* Top KPIs */}
-            <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            <div className={`grid gap-5 sm:grid-cols-2 ${isAdmin ? 'lg:grid-cols-3 xl:grid-cols-5' : 'lg:grid-cols-4'}`}>
                 {isAdmin && (
                     <StatsCard
                         icon={<FaBuilding className="text-xl text-blue-600" />}
@@ -133,6 +134,15 @@ export default function Dashboard() {
                         value={stats.totalBranches}
                         colorClass="text-blue-600"
                         bgColorClass="bg-blue-100"
+                    />
+                )}
+                {isAdmin && (
+                    <StatsCard
+                        icon={<FaUsers className="text-xl text-indigo-600" />}
+                        title="Total Families"
+                        value={stats.totalFamilies}
+                        colorClass="text-indigo-600"
+                        bgColorClass="bg-indigo-100"
                     />
                 )}
                 <StatsCard

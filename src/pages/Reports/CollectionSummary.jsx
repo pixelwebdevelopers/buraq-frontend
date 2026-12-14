@@ -292,7 +292,7 @@ export default function CollectionSummaryReport() {
                         <div className="flex gap-4">
                             <img src={logo} alt="Logo" className="h-16 w-auto" />
                             <div>
-                                <h1 className="text-xl font-bold uppercase">Buraq School System</h1>
+                                <h1 className="text-xl font-bold uppercase">Buraq School & College</h1>
                                 <p className="text-sm font-semibold uppercase">Fee Collection Summary Report</p>
                                 <p className="text-xs">{filters.startDate} to {filters.endDate}</p>
                             </div>
