@@ -393,7 +393,7 @@ export default function FamilyPendingFeesReport() {
                     <table className="w-full border-collapse">
                         <thead>
                             <tr className="border-b-[1.5pt] border-black">
-                                <th className="py-2 text-left text-[8pt] font-black uppercase">Father Name / Phone</th>
+                                <th className="py-2 text-left text-[8pt] font-black uppercase">Father Name / REF# Number</th>
                                 <th className="py-2 text-left text-[8pt] font-black uppercase">Siblings & Individual Dues</th>
                                 <th className="py-2 text-right text-[8pt] font-black uppercase">Family Total</th>
                             </tr>

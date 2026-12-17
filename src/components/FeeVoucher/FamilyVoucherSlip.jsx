@@ -83,7 +83,7 @@ export default function FamilyVoucherSlip({ group, family, students, accounts = 
                         <span className="ml-2 font-black uppercase truncate">{family.fatherName}</span>
                     </div>
                     <div className="flex items-center">
-                        <span className="font-bold whitespace-nowrap">Phone:</span>
+                        <span className="font-bold whitespace-nowrap">REF# Number:</span>
                         <span className="ml-2 font-mono font-black text-sm tracking-wide">{family.fatherPhone || family.motherPhone || '__________'}</span>
                     </div>
                 </div>

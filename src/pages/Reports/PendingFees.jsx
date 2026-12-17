@@ -425,7 +425,7 @@ export default function PendingFeesReport() {
                                 <th className="py-2 px-1 text-left text-[8pt] font-black uppercase text-gray-600">Sec</th>
                                 <th className="py-2 px-1 text-left text-[8pt] font-black uppercase text-gray-600">Student Name</th>
                                 <th className="py-2 px-1 text-left text-[8pt] font-black uppercase text-gray-600">Father's Name</th>
-                                <th className="py-2 px-1 text-left text-[8pt] font-black uppercase text-gray-600">Contact</th>
+                                <th className="py-2 px-1 text-left text-[8pt] font-black uppercase text-gray-600">REF# Number</th>
                                 <th className="py-2 px-1 text-center text-[8pt] font-black uppercase text-gray-600">Logs</th>
                                 <th className="py-2 px-1 text-right text-[8pt] font-black uppercase text-gray-600">Balance Due</th>
                             </tr>

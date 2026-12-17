@@ -242,7 +242,7 @@ export default function CollectionSummaryReport() {
                                 <tr>
                                     <th className="px-6 py-4">Date & Time</th>
                                     <th className="px-6 py-4">Family/Student</th>
-                                    <th className="px-6 py-4 text-center">Phone Number</th>
+                                    <th className="px-6 py-4 text-center">REF# Number</th>
                                     <th className="px-6 py-4 text-center border-l-2 border-white">Received By</th>
                                     <th className="px-6 py-4 text-right">Amount</th>
                                 </tr>
@@ -304,7 +304,7 @@ export default function CollectionSummaryReport() {
                             <tr className="border-b border-black text-left text-[10px] uppercase">
                                 <th className="py-2">Date</th>
                                 <th className="py-2">Parent Name</th>
-                                <th className="py-2">Phone Number</th>
+                                <th className="py-2">REF# Number</th>
                                 <th className="py-2">Student Name</th>
                                 <th className="py-2 text-right">Amount Paid</th>
                             </tr>

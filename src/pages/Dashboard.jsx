@@ -136,7 +136,7 @@ export default function Dashboard() {
                         bgColorClass="bg-blue-100"
                     />
                 )}
-                {isAdmin && (
+                {canSeeFinance && (
                     <StatsCard
                         icon={<FaUsers className="text-xl text-indigo-600" />}
                         title="Total Families"

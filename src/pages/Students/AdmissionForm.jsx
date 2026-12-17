@@ -81,7 +81,7 @@ export default function AdmissionForm({ isOpen, onClose, onSubmit, branches, isA
 
     const handleFamilySearch = async () => {
         if (!formData.fatherPhone) {
-            toast.error('Please enter a phone number first');
+            toast.error('Please enter a REF# number first');
             return;
         }
 
@@ -150,16 +150,16 @@ export default function AdmissionForm({ isOpen, onClose, onSubmit, branches, isA
                                     <p className="text-xs text-gray-500 mt-1 font-medium leading-relaxed">
                                         {isEditing
                                             ? "Family details are managed separately in the Family Tree section."
-                                            : "A family tree is constructed automatically based on the Father's phone number within the target branch. It links sibling records together for fee management."}
+                                            : "A family tree is constructed automatically based on the REF# number within the target branch. It links sibling records together for fee management."}
                                     </p>
                                 </div>
                             </div>
 
                             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
                                 <div>
-                                    <label className="block text-xs font-semibold text-gray-700 mb-1.5 uppercase">Father Phone <span className="text-red-500">*</span></label>
+                                    <label className="block text-xs font-semibold text-gray-700 mb-1.5 uppercase">REF# Number <span className="text-red-500">*</span></label>
                                     <div className="flex gap-2">
-                                        <input required type="text" name="fatherPhone" value={formData.fatherPhone} onChange={handleChange} disabled={isEditing} className="flex-1 rounded-lg border border-gray-300 px-3 py-2 text-sm focus:border-[#4B5EAA] focus:ring-1 focus:ring-[#4B5EAA] outline-none transition-all shadow-sm disabled:bg-gray-100 disabled:text-gray-500" placeholder="e.g. 03xx-xxxxxxx" />
+                                        <input required type="text" name="fatherPhone" value={formData.fatherPhone} onChange={handleChange} disabled={isEditing} className="flex-1 rounded-lg border border-gray-300 px-3 py-2 text-sm focus:border-[#4B5EAA] focus:ring-1 focus:ring-[#4B5EAA] outline-none transition-all shadow-sm disabled:bg-gray-100 disabled:text-gray-500" placeholder="Enter REF# number" />
                                         {!isEditing && (
                                             <button
                                                 type="button"

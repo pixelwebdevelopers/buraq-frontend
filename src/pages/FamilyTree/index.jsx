@@ -25,7 +25,7 @@ export default function FamilyTree() {
         e.preventDefault();
         const searchQuery = query.trim();
         if (!searchQuery) {
-            setError('Please enter a phone number, father name, or family ID to search.');
+            setError('Please enter a REF# number, father name, or family ID to search.');
             return;
         }
 
@@ -159,7 +159,7 @@ export default function FamilyTree() {
                                 value={query}
                                 onChange={(e) => setQuery(e.target.value)}
                                 className="pl-10 w-full py-2.5 px-4 bg-gray-50 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#4B5EAA]/50 focus:border-[#4B5EAA] focus:bg-white outline-none transition-all duration-200"
-                                placeholder="Enter Father Name, Phone Number, or Family ID"
+                                placeholder="Enter Father Name, REF# Number, or Family ID"
                             />
                         </div>
                     </div>
@@ -200,7 +200,7 @@ export default function FamilyTree() {
                                 <tr>
                                     <th className="px-6 py-4">ID</th>
                                     <th className="px-6 py-4">Father Name</th>
-                                    <th className="px-6 py-4">Phone Number</th>
+                                    <th className="px-6 py-4">REF# Number</th>
                                     <th className="px-6 py-4">Branch</th>
                                     <th className="px-6 py-4">Occupation</th>
                                     <th className="px-6 py-4">Balance</th>
@@ -289,7 +289,7 @@ export default function FamilyTree() {
                         </div>
                         <h3 className="text-lg font-bold text-gray-800 mb-1">No Families to Display</h3>
                         <p className="text-gray-500 text-sm max-w-sm">
-                            Use the search bar above to find a family using the father's name, phone number, or family ID.
+                            Use the search bar above to find a family using the father's name, REF# number, or family ID.
                         </p>
                     </div>
                 )}
@@ -425,7 +425,7 @@ export default function FamilyTree() {
                                 </div>
                                 <div className="grid grid-cols-2 gap-4">
                                     <div>
-                                        <label className="block text-sm font-semibold text-gray-700 mb-1">Phone Number</label>
+                                        <label className="block text-sm font-semibold text-gray-700 mb-1">REF# Number</label>
                                         <input
                                             type="text"
                                             required

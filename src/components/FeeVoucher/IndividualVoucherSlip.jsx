@@ -80,7 +80,7 @@ export default function IndividualVoucherSlip({ voucher, student, family, copyTy
                         <span className="ml-2 font-black uppercase truncate">{familyData.fatherName || '________________'}</span>
                     </div>
                     <div className="flex items-center">
-                        <span className="font-bold whitespace-nowrap">Phone:</span>
+                        <span className="font-bold whitespace-nowrap">REF# Number:</span>
                         <span className="ml-2 font-mono font-black text-sm tracking-wide">{familyData.fatherPhone || familyData.motherPhone || '__________'}</span>
                     </div>
                 </div>
